@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Hide Google Upgrade Button",
+  "version": "1.0.0",
+  "description": "Hides the \"Upgrade\" button in Google Docs, Slides, Sheets, Drive, Gmail and other Google apps.",
+  "content_scripts": [
+    {
+      "matches": ["*://*.google.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ]
+}
